@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nAdd Next.js interview practice exercises\n\n10 exercises covering Next.js App Router features:\n- Route handlers \\(API routes\\)\n- Dynamic routes \\([id], [...slug]\\)\n- Server vs Client Components\n- Layouts and templates\n- Server Actions\n- Middleware\n- Loading/error/not-found states\n- Data fetching patterns\n- Streaming with Suspense\n- Route groups and parallel routes\n\nEach exercise includes Playwright tests and a README with requirements.\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
